@@ -2,7 +2,7 @@ from pathlib import Path
 
 SETUP = "I was ready at 8:12,"
 PUNCHLINE = "then my neighbour's toddler hid one shoe in the rice cooker."
-EXCUSE = SETUP + " " + PUNCHLINE
+EXCUSE = " ".join((SETUP, PUNCHLINE))
 
 
 def main() -> None:
